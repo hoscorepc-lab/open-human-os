@@ -1,0 +1,5 @@
+setuptools
+grpcio==1.75.1
+pillow
+protobuf
+certifi
